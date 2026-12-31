@@ -1,0 +1,80 @@
+{
+ "title": "Tampil Biasa Aja Bikin Kurang Pede?",
+ "description": "Bikin penampilanmu makin kece dengan Kacamata kalcer dari Uji studio. Cek keranjang kuning sekarang.",
+ "hashtags": "#ujistudio #kacamatakalcer #fashionpria #fashionwanita #ootdindo #gayakece #shorts",
+ "scenes": [
+  {
+   "setting": "living room",
+   "expression": "sad",
+   "action": "shrug",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "rain",
+   "prop": "none",
+   "sign": "GAYA BIASA",
+   "caption": "Kurang pede",
+   "say": "Merasa penampilanmu kurang menarik saat jalan keluar?"
+  },
+  {
+   "setting": "living room",
+   "expression": "confused",
+   "action": "facepalm",
+   "other": "friend",
+   "other_expression": "confused",
+   "fx": "none",
+   "prop": "none",
+   "sign": "BINGUNG",
+   "caption": "Bingung pilih gaya",
+   "say": "Padahal kamu adalah pecinta fashion yang selalu ingin tampil beda setiap hari."
+  },
+  {
+   "setting": "street",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Kacamata kalcer",
+   "say": "Tenang, sekarang ada Kacamata kalcer dari Uji studio yang siap bantu kamu."
+  },
+  {
+   "setting": "street",
+   "expression": "love",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "hearts",
+   "prop": "none",
+   "sign": "",
+   "caption": "Makin kece",
+   "say": "Membuat penampilanmu makin kece seketika di setiap kesempatan."
+  },
+  {
+   "setting": "street",
+   "expression": "happy",
+   "action": "celebrate",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "stars",
+   "prop": "none",
+   "sign": "",
+   "caption": "Harga pas",
+   "say": "Harganya cuma seratus dua puluh ribu rupiah saja untuk kamu miliki."
+  },
+  {
+   "setting": "street",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Cek keranjang",
+   "say": "Yuk, tunggu apa lagi? Cek keranjang kuning sekarang."
+  }
+ ],
+ "voice": "Algieba"
+}
