@@ -1,0 +1,92 @@
+{
+ "title": "Satu Benda Bikin Gaya Berubah?",
+ "description": "Kacamata kalcer dari Uji studio siap membuat penampilanmu makin kece. Cek keranjang kuning sekarang! Menurutmu gaya kalcer itu seperti apa?",
+ "hashtags": "#shorts #kacamatakalcer #ujistudio #fashionindonesia #kacamata #ootdindo #gayakece",
+ "scenes": [
+  {
+   "setting": "office",
+   "expression": "confused",
+   "action": "sit",
+   "other": "none",
+   "other_expression": "smug",
+   "fx": "idea",
+   "prop": "none",
+   "sign": "",
+   "caption": "Benda Kecil Pengubah Gaya?",
+   "say": "Tahu nggak barang kecil apa yang bisa bikin gaya kamu langsung beda drastis?"
+  },
+  {
+   "setting": "office",
+   "expression": "sad",
+   "action": "facepalm",
+   "other": "friend",
+   "other_expression": "confused",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Gaya Masih Terasa Kurang",
+   "say": "Baju udah rapi dan keren, tapi rasanya masih ada yang kurang pas dilihat?"
+  },
+  {
+   "setting": "shop",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Kenalkan Kacamata Kalcer",
+   "say": "Kenalin nih solusinya, Kacamata kalcer keren dari Uji studio!"
+  },
+  {
+   "setting": "shop",
+   "expression": "smug",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Favorit Pecinta Fashion",
+   "say": "Khusus pecinta fashion, kacamata ini beneran pas banget dipakai buat nongkrong santai."
+  },
+  {
+   "setting": "park",
+   "expression": "love",
+   "action": "dance",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "hearts",
+   "prop": "none",
+   "sign": "",
+   "caption": "Bikin Penampilan Makin Kece",
+   "say": "Bentuknya trendi dan membuat penampilanmu makin kece seharian penuh."
+  },
+  {
+   "setting": "park",
+   "expression": "shock",
+   "action": "jump",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Harga Pas Di Kantong",
+   "say": "Dapetin sekarang dengan harga cuma seratus dua puluh ribu rupiah saja!"
+  },
+  {
+   "setting": "park",
+   "expression": "happy",
+   "action": "celebrate",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "stars",
+   "prop": "none",
+   "sign": "",
+   "caption": "Langsung Checkout Sekarang",
+   "say": "Yuk jangan sampai kehabisan, langsung cek keranjang kuning!"
+  }
+ ],
+ "voice": "Algieba"
+}
