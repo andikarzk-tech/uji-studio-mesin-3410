@@ -1,6 +1,109 @@
 {
-  "brand": "Parallel Earth",
-  "videos_per_day": 2,
+  "brand": "Uji studio",
+  "videos_per_day": 1,
   "youtube_channel_id": "",
-  "niche_mode": "whatif"
+  "niche_mode": "custom",
+  "visual": "cartoon",
+  "niche": "Kacamata kalcer. Kacamata",
+  "categories": [
+    "tren kacamata",
+    "gaya kacamata",
+    "tips fashion",
+    "kacamata estetik",
+    "pilih kacamata",
+    "kacamata retro",
+    "aksesoris keren"
+  ],
+  "tags": [
+    "kacamata kalcer",
+    "kacamata",
+    "tips kacamata",
+    "fashion kacamata",
+    "kacamata vintage",
+    "rekomendasi kacamata",
+    "uji studio"
+  ],
+  "cta_comment": "Kacamata mana nih yang paling cocok buat gaya kamu? Coba tulis di kolom komentar ya!",
+  "subscribe_line": "Subscribe Uji Studio biar gak ketinggalan tren kacamata keren lainnya!",
+  "character": {
+    "gaya": "mini",
+    "tokoh": "orang",
+    "motif": "polos",
+    "rambut": "topi",
+    "mata": "bulat",
+    "kepala": 44,
+    "tinggi": 42,
+    "lebar": 24,
+    "garis": 0,
+    "kotak": 0,
+    "kulit": "#e8beac",
+    "baju": "#3d5a80",
+    "celana": "#293241",
+    "helai": "#ee6c4d",
+    "warna_motif": "#ffffff",
+    "bagian": [
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "kacamata_hitam",
+        "warna": "#1b1b1f",
+        "warna2": "#1b1b1f"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "dasi_kupu",
+        "warna": "#ee6c4d",
+        "warna2": "#f4f1de"
+      },
+      {
+        "skala": 1,
+        "geser": [
+          0,
+          0,
+          0
+        ],
+        "putar": 0,
+        "paket": "tas",
+        "warna": "#e07a5f",
+        "warna2": "#fac775"
+      }
+    ]
+  },
+  "theme": "ad",
+  "duration": 30,
+  "language": "id",
+  "tts_voice": "Algieba",
+  "music": "ceria",
+  "render": "3d",
+  "product": {
+    "name": "Kacamata kalcer",
+    "about": "Kacamata",
+    "benefits": [
+      "Membuat penampilanmu makin kece"
+    ],
+    "audience": "Pecinta fashion",
+    "price": "Rp. 120.000",
+    "cta": "Cek kranjang kuning",
+    "photos": [
+      {
+        "file": "1.png",
+        "potong": false
+      },
+      {
+        "file": "2.png",
+        "potong": false
+      }
+    ]
+  }
 }
