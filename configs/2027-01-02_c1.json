@@ -1,0 +1,80 @@
+{
+ "title": "Gaya Makin Kece Pakai Kacamata Kalcer",
+ "description": "Bikin penampilanmu makin kece dengan kacamata kalcer dari Uji studio. Cek keranjang kuning sekarang.",
+ "hashtags": "#ujistudio #kacamatakalcer #fashionpria #fashionwanita #gayakece #ootdindo #racunshopee #shorts",
+ "scenes": [
+  {
+   "setting": "living room",
+   "expression": "confused",
+   "action": "shrug",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "Gaya Kurang?",
+   "caption": "Penampilan kurang maksimal?",
+   "say": "Pernah ngerasa gaya kamu biasa aja dan kurang menarik pas jalan?"
+  },
+  {
+   "setting": "living room",
+   "expression": "happy",
+   "action": "point",
+   "other": "none",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Waktunya tampil beda",
+   "say": "Tenang, khusus buat pecinta fashion, ini saatnya bikin penampilanmu makin kece seketika."
+  },
+  {
+   "setting": "shop",
+   "expression": "happy",
+   "action": "talk",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Kacamata kalcer",
+   "say": "Kenalin nih, kacamata kalcer dari Uji studio yang siap bikin penampilanmu makin kece."
+  },
+  {
+   "setting": "shop",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Pas buat fashion",
+   "say": "Desainnya pas banget buat kamu pecinta fashion yang mau tampil beda setiap hari."
+  },
+  {
+   "setting": "shop",
+   "expression": "happy",
+   "action": "celebrate",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "sparkle",
+   "prop": "none",
+   "sign": "",
+   "caption": "Harga seratus dua puluh ribu",
+   "say": "Harganya cuma seratus dua puluh ribu rupiah saja teman-teman."
+  },
+  {
+   "setting": "shop",
+   "expression": "happy",
+   "action": "point",
+   "other": "product",
+   "other_expression": "happy",
+   "fx": "none",
+   "prop": "none",
+   "sign": "",
+   "caption": "Cek keranjang kuning",
+   "say": "Yuk buruan diorder dan cek keranjang kuning sekarang juga."
+  }
+ ],
+ "voice": "Algieba"
+}
